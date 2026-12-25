@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tsao1989-rgb.github.io/mark-japanfixer/sitemap.xml
